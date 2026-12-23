@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this living dataset in journalism, research, benchmarks, or AI workflows, please cite it using the metadata below."
+type: dataset
+title: "Cruise Drink Package & Shore Port DIY Index 2026"
+version: "2026.12.23"
+date-released: "2026-12-23"
+license: "CC0-1.0"
+repository-code: "https://github.com/DONJELESEIN/cruise-drink-and-port-diy-index-2026"
+url: "https://cruisebarmath.com/"
+abstract: "Verified 2026 dataset comparing cruise line beverage package all-in costs, gratuities, and cocktail break-even counts alongside DIY public transit vs ship shore excursion costs across 10 major global cruise ports."
+authors:
+  - name: "CruiseBarMath"
+    website: "https://cruisebarmath.com/"
+keywords:
+  - "cruise"
+  - "beverage packages"
+  - "shore excursions"
+  - "DIY cruise ports"
+  - "CruiseBarMath"
+  - "2026"
