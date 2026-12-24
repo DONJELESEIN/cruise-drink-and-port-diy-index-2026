@@ -1,0 +1,33 @@
+{
+  "title": "Cruise Drink Package & Shore Port DIY Index (2026)",
+  "description": "CC0-1.0 dataset comparing 2026 cruise line beverage package break-even costs across 10 major fleets alongside DIY shore port vs. ship excursion cost benchmarks across 10 global cruise ports. Companion dataset for CruiseBarMath (https://cruisebarmath.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "cruise",
+    "travel-data",
+    "ports",
+    "pricing",
+    "open-data",
+    "dataset",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://cruisebarmath.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://cruisebarmath.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
